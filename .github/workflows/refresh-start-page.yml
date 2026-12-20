@@ -28,7 +28,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out templates and scripts
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, Node.js 24
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6, Node.js 24
         with:
           persist-credentials: false
 
@@ -82,7 +82,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out gh-pages content
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, Node.js 24
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6, Node.js 24
         with:
           ref: gh-pages
           persist-credentials: false
@@ -91,7 +91,7 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0, Node.js 24
 
       - name: Upload APT repository as Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0, internally Node.js 24
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.0, internally Node.js 24
         with:
           path: .
 
